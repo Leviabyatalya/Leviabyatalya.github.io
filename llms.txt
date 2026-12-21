@@ -1,10 +1,16 @@
 # Levia by Atalya
 
+atalya.shapira@gmail.com
+
+052-541-0713
+
 ## עתליה שפירא
 
-נעים להכיר, אני עתליה שפירא. למדתי תזונה בשיטת הרמב״ם אצל ד״ר גיל יוסף שחר. כאן אני מחברת בין האוכל שבצלחת, התנועה במהלך היום והשינה בלילה.
+מהארוחה הראשונה ועד השעה שלפני השינה, נבנה יחד שגרה שיש בה מקום לאוכל שאוהבים, לתנועה ולמנוחה.
 
-- [תזונה שמתחילה בהקשבה.](https://leviabyatalya.github.io/)
+- [תזונה, תנועה ושינה](https://leviabyatalya.github.io/)
+
+- [מתכונים](https://leviabyatalya.github.io/recipes/) — סלט חומוס, אבוקדו וטחינה, טוסט אבוקדו וצנונית, מרק עדשים כתומות וגזר, שיבולת שועל עם אוכמניות
 
 - [קצת עליי](https://leviabyatalya.github.io/about/) — על לימודי התזונה שלי בשיטת הרמב״ם אצל ד״ר גיל יוסף שחר, ההיכרות עם גישות תזונה שונות והקשר בין קריאת בדיקות דם להיכרות עם האדם.
 
@@ -14,9 +20,11 @@
 
 ## Atalya Shapira
 
-Hi, I’m Atalya Shapira. I studied the Maimonides approach to nutrition with Dr. Gil Yosef Shachar. Here I bring together the food on our plates, how we move during the day and how we sleep at night.
+From the first meal of the day to the hour before bed, we’ll build a routine with room for the food you love, movement and rest.
 
-- [Nutrition starts with listening.](https://leviabyatalya.github.io/en/)
+- [Nutrition, movement and sleep](https://leviabyatalya.github.io/en/)
+
+- [Recipes](https://leviabyatalya.github.io/en/recipes/) — Chickpea, avocado and tahini salad, Avocado and radish toast, Red lentil and carrot soup, Overnight oats with blueberries
 
 - [About me](https://leviabyatalya.github.io/en/about/) — My studies with Dr. Gil Yosef Shachar covered the Maimonides approach to nutrition, reading blood tests and understanding individual routines.
 
