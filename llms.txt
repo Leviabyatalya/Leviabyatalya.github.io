@@ -1,20 +1,16 @@
 # Levia by Atalya
 
-atalya.shapira@gmail.com
-
-052-541-0713
-
 ## עתליה שפירא
 
 מהארוחה הראשונה ועד השעה שלפני השינה, נבנה יחד שגרה שיש בה מקום לאוכל שאוהבים, לתנועה ולמנוחה.
 
-- [לחיות נכון](https://leviabyatalya.github.io/)
+- [לחיות נכון](https://leviabyatalya.co.il/)
 
-- [מתכונים](https://leviabyatalya.github.io/recipes/) — סלט חומוס, אבוקדו וטחינה, טוסט אבוקדו וצנונית, מרק עדשים כתומות וגזר, שיבולת שועל עם אוכמניות
+- [מתכונים](https://leviabyatalya.co.il/recipes/) — סלט חומוס, אבוקדו וטחינה, טוסט אבוקדו וצנונית, מרק עדשים כתומות וגזר, שיבולת שועל עם אוכמניות
 
-- [קצת עליי](https://leviabyatalya.github.io/about/) — על לימודי התזונה שלי בשיטת הרמב״ם אצל ד״ר גיל יוסף שחר, ההיכרות עם גישות תזונה שונות והקשר בין קריאת בדיקות דם להיכרות עם האדם.
+- [קצת עליי](https://leviabyatalya.co.il/about/) — על לימודי התזונה שלי בשיטת הרמב״ם אצל ד״ר גיל יוסף שחר, ההיכרות עם גישות תזונה שונות והקשר בין קריאת בדיקות דם להיכרות עם האדם.
 
-- [הצהרת נגישות](https://leviabyatalya.github.io/accessibility/)
+- [הצהרת נגישות](https://leviabyatalya.co.il/accessibility/)
 
 - [אינסטגרם](https://www.instagram.com/levia_by_atalya/)
 
@@ -22,12 +18,12 @@ atalya.shapira@gmail.com
 
 From the first meal of the day to the hour before bed, we’ll build a routine with room for the food you love, movement and rest.
 
-- [Nutrition, movement and sleep](https://leviabyatalya.github.io/en/)
+- [Nutrition, movement and sleep](https://leviabyatalya.co.il/en/)
 
-- [Recipes](https://leviabyatalya.github.io/en/recipes/) — Chickpea, avocado and tahini salad, Avocado and radish toast, Red lentil and carrot soup, Overnight oats with blueberries
+- [Recipes](https://leviabyatalya.co.il/en/recipes/) — Chickpea, avocado and tahini salad, Avocado and radish toast, Red lentil and carrot soup, Overnight oats with blueberries
 
-- [About me](https://leviabyatalya.github.io/en/about/) — My studies with Dr. Gil Yosef Shachar covered the Maimonides approach to nutrition, reading blood tests and understanding individual routines.
+- [About me](https://leviabyatalya.co.il/en/about/) — My studies with Dr. Gil Yosef Shachar covered the Maimonides approach to nutrition, reading blood tests and understanding individual routines.
 
-- [Accessibility statement](https://leviabyatalya.github.io/en/accessibility/)
+- [Accessibility statement](https://leviabyatalya.co.il/en/accessibility/)
 
 - [Instagram](https://www.instagram.com/levia_by_atalya/)
